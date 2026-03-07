@@ -8,8 +8,8 @@
     "Enaium"
   ],
   "contact": {
-    "homepage": "https://github.com/Enaium-FabricMC/AlwaysOpenWater",
-    "sources": "https://github.com/Enaium-FabricMC/AlwaysOpenWater"
+    "homepage": "https://github.com/Enaium/fabric-mod-AlwaysOpenWater",
+    "sources": "https://github.com/Enaium/fabric-mod-AlwaysOpenWater"
   },
   "license": "MIT",
   "icon": "assets/aow/icon.png",
