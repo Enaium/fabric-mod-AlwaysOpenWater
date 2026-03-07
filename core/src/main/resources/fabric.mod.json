@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "aow",
+  "version": "@version@",
+  "name": "AlwaysOpenWater",
+  "description": "Keep the water always open!",
+  "authors": [
+    "Enaium"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Enaium-FabricMC/AlwaysOpenWater",
+    "sources": "https://github.com/Enaium-FabricMC/AlwaysOpenWater"
+  },
+  "license": "MIT",
+  "icon": "assets/aow/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "cn.enaium.aow.AlwaysOpenWater::initializer"
+    ]
+  },
+  "mixins": [
+    "aow.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "@minecraft_version@",
+    "java": ">=@java_version@"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

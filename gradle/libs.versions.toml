@@ -1,0 +1,10 @@
+[versions]
+publish = "0.8.4"
+fmg = "0.0.3"
+loom = "1.15-SNAPSHOT"
+gson = "2.2.4"
+
+[libraries]
+loom = { module = "net.fabricmc:fabric-loom", version.ref = "loom" }
+publish = { module = "me.modmuss50.mod-publish-plugin:me.modmuss50.mod-publish-plugin.gradle.plugin", version.ref = "publish" }
+fmg = { module = "cn.enaium.fabric-multi-game:cn.enaium.fabric-multi-game.gradle.plugin", version.ref = "fmg" }

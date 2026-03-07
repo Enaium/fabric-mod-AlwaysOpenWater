@@ -1,6 +1,9 @@
-include("_1.16.5")
-include("_1.17.1")
-include("_1.18.2")
-include("_1.19.4")
-include("_1.20.6")
-include("_1.21.11")
+rootProject.name = "AlwaysOpenWater"
+
+include(":core")
+include(":game:1.16.5")
+include(":game:1.17.1")
+include(":game:1.18.2")
+include(":game:1.19.4")
+include(":game:1.20.6")
+include(":game:1.21.11")
