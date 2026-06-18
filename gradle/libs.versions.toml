@@ -1,8 +1,7 @@
 [versions]
-publish = "0.8.4"
-fmg = "0.0.3"
-loom = "1.15-SNAPSHOT"
-gson = "2.2.4"
+publish = "1.1.0"
+fmg = "0.0.8"
+loom = "1.17-SNAPSHOT"
 
 [libraries]
 loom = { module = "net.fabricmc:fabric-loom", version.ref = "loom" }
