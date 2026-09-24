@@ -1,5 +1,5 @@
 [versions]
-publish = "1.1.0"
+publish = "2.2.1"
 fmg = "0.0.8"
 loom = "1.17-SNAPSHOT"
 
