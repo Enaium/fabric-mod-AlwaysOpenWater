@@ -6,7 +6,7 @@ plugins {
 
 afterEvaluate {
     publishMods {
-        val disableObfuscation = properties.getOrDefault("fabric.loom.disableObfuscation", false).toString().toBoolean()
+        val disableObfuscation = (findProperty("fabric.loom.disableObfuscation") ?: false).toString().toBoolean()
         file = tasks.named<AbstractArchiveTask>(if (disableObfuscation) "jar" else "remapJar").get().archiveFile.get()
         type = STABLE
         displayName = "AOW ${project.version}"
@@ -17,14 +17,15 @@ afterEvaluate {
             projectId = "749753"
             accessToken = providers.gradleProperty("curseforge.token")
             minecraftVersions.add(property("minecraft.version").toString())
-            requires("fabric-api")
+            client = true
+            requires("fabric-api", "mineconf")
         }
 
         modrinth {
             projectId = "vtWKK6b6"
             accessToken = providers.gradleProperty("modrinth.token")
             minecraftVersions.add(property("minecraft.version").toString())
-            requires("fabric-api")
+            requires("fabric-api", "mineconf")
         }
 
         github {

@@ -1,9 +1,11 @@
 [versions]
+mineconf = "1.2.0"
 publish = "2.2.1"
 fmg = "0.0.8"
-loom = "1.17-SNAPSHOT"
+loom = "1.18-SNAPSHOT"
 
 [libraries]
+mineconf = { module = "cn.enaium:mineconf-api", version.ref = "mineconf" }
 loom = { module = "net.fabricmc:fabric-loom", version.ref = "loom" }
 publish = { module = "me.modmuss50.mod-publish-plugin:me.modmuss50.mod-publish-plugin.gradle.plugin", version.ref = "publish" }
 fmg = { module = "cn.enaium.fabric-multi-game:cn.enaium.fabric-multi-game.gradle.plugin", version.ref = "fmg" }

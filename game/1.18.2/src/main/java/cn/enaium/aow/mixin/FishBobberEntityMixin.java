@@ -24,6 +24,7 @@ package cn.enaium.aow.mixin;
 
 import net.minecraft.entity.projectile.FishingBobberEntity;
 import net.minecraft.util.math.BlockPos;
+import cn.enaium.aow.config.AowConfig;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -36,11 +37,17 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public class FishBobberEntityMixin {
     @Inject(at = @At("HEAD"), method = "isInOpenWater", cancellable = true)
     private void isInOpenWater(CallbackInfoReturnable<Boolean> cir) {
+        if (!AowConfig.enabled.getValue()) {
+            return;
+        }
         cir.setReturnValue(true);
     }
 
     @Inject(at = @At("HEAD"), method = "isOpenOrWaterAround", cancellable = true)
     private void isOpenOrWaterAround(BlockPos pos, CallbackInfoReturnable<Boolean> cir) {
+        if (!AowConfig.enabled.getValue()) {
+            return;
+        }
         cir.setReturnValue(true);
     }
 }
