@@ -1,8 +1,8 @@
 [versions]
-mineconf = "1.2.0"
+mineconf = "+"
 publish = "2.2.1"
 fmg = "0.0.8"
-loom = "1.18-SNAPSHOT"
+loom = "1.19-SNAPSHOT"
 
 [libraries]
 mineconf = { module = "cn.enaium:mineconf-api", version.ref = "mineconf" }
